@@ -32,7 +32,7 @@ jobs:
         run: make deps
 
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@17ebc353996a2841dc0b207c184c1722a219b928  # v9
+        uses: golangci/golangci-lint-action@cc093231b8ee9ab1ca0dcfd8cd421bed99bc4d2d  # v9
         with:
           version: v2.13.2
 
